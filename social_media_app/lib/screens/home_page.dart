@@ -62,7 +62,7 @@ class HomePage extends StatelessWidget {
         backgroundColor: Colors.black,
         elevation: 0,
         title: Text(
-          "𝙸𝙶𝚞𝚎𝚜𝚜?",
+          "𝙏𝙧𝙖𝙫𝙚𝙡𝙜𝙧𝙖𝙢",
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
         actions: [
